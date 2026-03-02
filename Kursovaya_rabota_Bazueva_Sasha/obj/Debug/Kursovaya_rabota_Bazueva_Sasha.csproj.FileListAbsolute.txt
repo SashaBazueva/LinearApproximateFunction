@@ -1,0 +1,11 @@
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\bin\Debug\Kursovaya_rabota_Bazueva_Sasha.exe.config
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\bin\Debug\Kursovaya_rabota_Bazueva_Sasha.exe
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\bin\Debug\Kursovaya_rabota_Bazueva_Sasha.pdb
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.csproj.AssemblyReference.cache
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.Properties.Resources.resources
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.csproj.GenerateResource.cache
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.csproj.CoreCompileInputs.cache
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.exe
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.pdb
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.Form1.resources
+C:\Users\sbazu\source\repos\Kursovaya_rabota_Bazueva_Sasha\Kursovaya_rabota_Bazueva_Sasha\obj\Debug\Kursovaya_rabota_Bazueva_Sasha.Form2.resources
